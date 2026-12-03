@@ -611,38 +611,6 @@ a:hover {
     display: none;
 }
 
-.recipe-tabs {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0;
-    width: fit-content;
-    margin: 1rem 0;
-    border-bottom: 1px solid var(--color-border);
-}
-
-.recipe-tabs__button {
-    appearance: none;
-    border: 1px solid transparent;
-    border-bottom: 0;
-    background: transparent;
-    color: var(--color-muted);
-    padding: 0.5rem 0.9rem;
-    cursor: pointer;
-    font: inherit;
-}
-
-.recipe-tabs__button:hover {
-    color: var(--color-link-hover);
-}
-
-.recipe-tabs__button.active {
-    margin-bottom: -1px;
-    border-color: var(--color-border);
-    background: var(--color-background);
-    color: var(--color-text);
-    font-weight: bold;
-}
-
 /* ------------------------------------------------------------
    Calculadora del panadero
 ------------------------------------------------------------ */
